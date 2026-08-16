@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <!-- ScrollView for scrolling content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Profile Picture Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="24dp">
+
+                <ImageView
+                    android:id="@+id/profileImage"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/profile_picture"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Profile Picture"
+                    android:background="@drawable/circle_border"
+                    android:padding="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Profile Picture"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:textColor="#666666"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Full Name -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/fullName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Full Name"
+                android:background="@drawable/edit_text_border"
+                android:padding="14dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Student ID -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/studentId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Student ID"
+                android:background="@drawable/edit_text_border"
+                android:padding="14dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Programme -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/programme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Programme"
+                android:background="@drawable/edit_text_border"
+                android:padding="14dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Department -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/department"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Department"
+                android:background="@drawable/edit_text_border"
+                android:padding="14dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Semester -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/semester"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Semester"
+                android:background="@drawable/edit_text_border"
+                android:padding="14dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Email Address -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email Address"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/edit_text_border"
+                android:padding="14dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Phone Number -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/phoneNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Phone Number"
+                android:inputType="phone"
+                android:background="@drawable/edit_text_border"
+                android:padding="14dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Save"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginEnd="6dp"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/clearButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Clear"
+            android:backgroundTint="#FF9800"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/editButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Edit"
+            android:backgroundTint="#2196F3"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginStart="6dp"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</LinearLayout>
